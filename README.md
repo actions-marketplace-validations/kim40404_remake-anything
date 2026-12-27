@@ -24,11 +24,11 @@ cd my-remake && npm install && npm run loop      # render candidate + run 6-axis
 </div>
 
 <p align="center">
-  <a href="./docs/media/remake-anything-motion.mp4">
-    <img src="./docs/media/remake-anything-motion.gif" alt="remake-anything — Closed-Loop Video Deconstruction & Remotion Scoring Walkthrough" width="100%" />
+  <a href="https://kimsang-agent-suite.vercel.app/#remake-anything">
+    <img src="./docs/media/remake-anything-motion.gif" alt="remake-anything — Architectural Launch Walkthrough" width="100%" />
   </a>
   <br/>
-  <sub>▶ Scene deconstruction, Remotion TSX scaffolding & perceptual SSIM/CIELAB scoring loop walkthrough — <a href="./docs/media/remake-anything-motion.mp4">watch full HD MP4</a></sub>
+  <sub>🔊 <strong>Watch 1080p HD Launch Film with Voiceover &amp; Sound Effects:</strong> <a href="https://kimsang-agent-suite.vercel.app/#remake-anything">Play in Browser (Live Showcase)</a> · <a href="./docs/media/remake-anything-motion.mp4">Download MP4</a></sub>
 </p>
 
 ```text
@@ -520,6 +520,13 @@ The automated test suite ([`test/remake.test.js`](./test/remake.test.js)) synthe
 - [ ] Homography / optical-flow camera motion classification (static vs. pan, zoom, and handheld shake)
 - [ ] Built-in `remake-anything iterate` command driving headless coding agents automatically until `--min` converges
 - [ ] Additional output targets alongside Remotion TSX (e.g., HyperFrames HTML compositions)
+
+---
+
+## Author & Commercial Integration
+
+Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
+Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
 
 ---
 
