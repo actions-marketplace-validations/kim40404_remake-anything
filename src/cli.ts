@@ -43,7 +43,7 @@ export function parseArgs(argv: readonly string[]): ParsedArgs {
   return a;
 }
 
-const targetOf = (v: string | boolean | undefined): ScaffoldTarget => {
+const targetOf = (v: string | boolean | string[] | undefined): ScaffoldTarget => {
   if (v === undefined || v === 'remotion') return 'remotion';
   if (v === 'hyperframes') return 'hyperframes';
   throw new Error(`unknown --target "${String(v)}" (use remotion or hyperframes)`);
