@@ -153,6 +153,7 @@ test('python convergence tracker passes --self-test and renders SVG + Markdown h
   const s2 = path.join(dir, 'iter-2-score.json');
   fs.writeFileSync(s1, JSON.stringify({
     score: 74,
+    advice: ['Fix cuts | then\ncheck <timing>', 'Lower priority'],
     components: { visual: 0.82, color: 0.8, cuts: 1, motion: 0.42, audio: null, duration: 1 },
     shots: [{ index: 1, start: 0, end: 2, score: 74, visual: 0.82, color: 0.8, deltaE: 10, motion: 0.42, tips: [] }],
   }));
@@ -165,7 +166,12 @@ test('python convergence tracker passes --self-test and renders SVG + Markdown h
   const res = spawnSync(pythonBin, [script, '--history', hist, '--append', s2, '--label', 'iter-2', '--target', '90', '--svg', svg, '--markdown', md], { encoding: 'utf8' });
   assert.equal(res.status, 0, res.stderr || res.stdout);
   assert.match(fs.readFileSync(svg, 'utf8'), /<svg[\s\S]*<polyline/);
-  assert.match(fs.readFileSync(md, 'utf8'), /CONVERGED \(>= 90\)/);
+  const summary = fs.readFileSync(md, 'utf8');
+  assert.match(summary, /CONVERGED \(>= 90\)/);
+  assert.ok(summary.includes('| Cut F1 | Top Advice |'));
+  assert.ok(summary.includes('| 100% | Fix cuts &#124; then check &lt;timing&gt; |'));
+  assert.ok(summary.includes('| 100% | — |'));
+  assert.ok(!summary.includes('Lower priority'));
 });
 
 test('hyperframes scaffold locks shot frames and palette into index.html', () => {

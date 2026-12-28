@@ -39,6 +39,7 @@ class IterationSnapshot:
     duration: float
     mean_delta_e: float
     shots: tuple[ShotMetric, ...]
+    top_advice: str = ""
 
 
 @dataclass(frozen=True)
@@ -65,6 +66,9 @@ def parse_snapshot(raw: dict[str, Any], iteration: int, label: str | None = None
     )
     mean_de = round(sum(s.delta_e for s in shots) / len(shots), 2) if shots else 0.0
     audio_val = comp.get("audio")
+    advice = raw.get("advice")
+    if not isinstance(advice, list):
+        advice = []
     return IterationSnapshot(
         iteration=iteration,
         label=str(label or raw.get("_label") or f"iter-{iteration}"),
@@ -77,6 +81,7 @@ def parse_snapshot(raw: dict[str, Any], iteration: int, label: str | None = None
         duration=float(comp.get("duration", 1.0)),
         mean_delta_e=mean_de,
         shots=shots,
+        top_advice=next((a.strip() for a in advice if isinstance(a, str) and a.strip()), ""),
     )
 
 
@@ -137,17 +142,23 @@ def analyze_convergence(
     )
 
 
+def markdown_advice(text: str) -> str:
+    # Keep each iteration on one row, even for multiline advice containing pipes.
+    return html.escape(" ".join(text.split()), quote=False).replace("|", "&#124;") or "—"
+
+
 def render_markdown(rep: ConvergenceReport) -> str:
     last = rep.snapshots[-1]
     status = f"CONVERGED (>= {rep.target})" if rep.converged else f"IN PROGRESS (< {rep.target})"
     lines = [
         "# Remake Convergence Summary", "",
         f"- **Status**: {status} | **Latest**: `{last.score}/100` | **Best**: `{rep.best_score}/100` (iter {rep.best_iteration}) | **Net Delta**: `{rep.net_delta:+d}`", "",
-        "| Iter | Label | Score | SSIM | CIELAB | Mean dE | Motion | Cuts |",
-        "|---:|---|---:|---:|---:|---:|---:|---:|",
+        "| Iter | Label | Score | SSIM | CIELAB | Mean dE | Motion | Cut F1 | Top Advice |",
+        "|---:|---|---:|---:|---:|---:|---:|---:|---|",
         *[
             f"| {s.iteration} | `{s.label}` | **{s.score}** | {round(s.visual * 100)}% | "
-            f"{round(s.color * 100)}% | {s.mean_delta_e:.1f} | {round(s.motion * 100)}% | {round(s.cuts * 100)}% |"
+            f"{round(s.color * 100)}% | {s.mean_delta_e:.1f} | {round(s.motion * 100)}% | {round(s.cuts * 100)}% | "
+            f"{markdown_advice(s.top_advice)} |"
             for s in rep.snapshots
         ],
         "", "## Perceptual Axis Regressions",
@@ -207,6 +218,7 @@ def run_self_test() -> int:
         for idx, (sc, vis, col, mot, sh_rows) in enumerate(frames, 1):
             p = root / f"score-{idx}.json"
             p.write_text(json.dumps({
+                "advice": ["", "Adjust timing", "Check color"] if idx == 1 else [],
                 "score": sc, "components": {"visual": vis, "color": col, "cuts": 1.0, "motion": mot, "audio": None, "duration": 1.0},
                 "shots": [{"index": i, "start": (i - 1) * 2.0, "end": i * 2.0, "score": ssc, "visual": sv, "color": scol, "deltaE": sde, "motion": sm} for i, ssc, sv, scol, sde, sm in sh_rows],
             }), encoding="utf-8")
@@ -214,7 +226,9 @@ def run_self_test() -> int:
         rep = analyze_convergence(snaps, target=85)
         assert not rep.converged and rep.best_score == 81 and rep.net_delta == 9
         assert any("CIELAB" in r for r in rep.regressing_axes) and any("Shot #2" in s for s in rep.stalled_shots)
-        assert ET.fromstring(render_svg(rep)).tag.endswith("svg") and "Shot #2" in render_markdown(rep)
+        md = render_markdown(rep)
+        assert ET.fromstring(render_svg(rep)).tag.endswith("svg") and "Shot #2" in md
+        assert "| Adjust timing |" in md and "Check color" not in md and md.count("| — |") == 2
     print("SELF-TEST OK: history, axis regression, stalled shot, markdown, and SVG verified.")
     return 0
 

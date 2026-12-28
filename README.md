@@ -425,6 +425,9 @@ python python/remake_convergence.py \
   --svg out/convergence/convergence.svg \
   --markdown out/convergence/convergence.md
 
+# Append the table with each iteration's first non-empty advice to a GitHub Actions step summary
+python python/remake_convergence.py --history out/convergence/history.jsonl >> "$GITHUB_STEP_SUMMARY"
+
 # Or analyze multiple standalone score.json snapshots directly
 python python/remake_convergence.py iter1/score.json iter2/score.json iter3/score.json --svg convergence.svg
 
