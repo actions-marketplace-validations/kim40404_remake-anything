@@ -63,14 +63,14 @@ test('v0.1.3 exports, zero-dependency invariant, server.json, action.yml, pyproj
   assert.equal(pkg.homepage, 'https://kimsang-agent-suite.vercel.app/#remake-anything');
   assert.ok(pkg.files.includes('server.json'));
 
-  assert.equal(serverJson.$schema, 'https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json');
+  assert.equal(pkg.mcpName, 'io.github.kim40404/remake-anything');
+  assert.equal(serverJson.$schema, 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json');
   assert.equal(serverJson.name, 'io.github.kim40404/remake-anything');
   assert.equal(serverJson.version, '0.1.3');
   assert.ok(serverJson.description.length > 10 && serverJson.description.length <= 100);
-  assert.equal(serverJson.packages[0].identifier, 'remake-anything');
-  assert.equal(serverJson.packages[0].version, '0.1.3');
+  assert.equal(serverJson.packages[0].registryType, 'oci');
+  assert.equal(serverJson.packages[0].identifier, 'ghcr.io/kim40404/remake-anything:0.1.3');
   assert.equal(serverJson.packages[0].transport.type, 'stdio');
-  assert.deepEqual(serverJson.packages[0].package_arguments, [{ type: 'positional', value: 'mcp' }]);
 
   for (const rel of [
     'action.yml',

@@ -2,6 +2,7 @@
   "name": "remake-anything",
   "version": "0.1.3",
   "description": "Reference video → editable Remotion project with the same shots, timing and palette → a similarity score that tells your agent what to fix. Loop until it matches.",
+  "mcpName": "io.github.kim40404/remake-anything",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
