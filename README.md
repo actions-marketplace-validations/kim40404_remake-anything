@@ -7,6 +7,7 @@
 [![CI](https://github.com/kim40404/remake-anything/actions/workflows/ci.yml/badge.svg)](https://github.com/kim40404/remake-anything/actions/workflows/ci.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/kim40404/remake-anything/badge)](https://scorecard.dev/viewer/?uri=github.com/kim40404/remake-anything)
 [![npm version](https://img.shields.io/npm/v/remake-anything?color=cb3837&logo=npm)](https://www.npmjs.com/package/remake-anything)
+[![remake-anything MCP server](https://glama.ai/mcp/servers/kim40404/remake-anything/badges/score.svg)](https://glama.ai/mcp/servers/kim40404/remake-anything)
 [![Live Showcase](https://img.shields.io/badge/live%20demo-vercel-000000?logo=vercel)](https://kimsang-agent-suite.vercel.app/#remake-anything)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8%20(strict)-3178C6?logo=typescript&logoColor=white)
 ![Runtime Dependencies](https://img.shields.io/badge/runtime%20dependencies-0%20(%2B%20ffmpeg)-16a34a)
@@ -523,6 +524,15 @@ The automated test suite ([`test/remake.test.js`](./test/remake.test.js)) synthe
 - [ ] Homography / optical-flow camera motion classification (static vs. pan, zoom, and handheld shake)
 - [ ] Built-in `remake-anything iterate` command driving headless coding agents automatically until `--min` converges
 - [ ] Additional output targets alongside Remotion TSX (e.g., HyperFrames HTML compositions)
+
+---
+
+## Try it on Glama
+
+The `remake-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/kim40404/remake-anything), where you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
 
 ---
 
