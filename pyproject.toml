@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "remake-anything-convergence"
-version = "0.1.2"
+version = "0.1.3"
 description = "Zero-dependency multi-iteration convergence analyzer and standalone SVG plotter for remake-anything."
 readme = "README.md"
 requires-python = ">=3.9"

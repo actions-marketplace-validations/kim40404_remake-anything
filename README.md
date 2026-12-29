@@ -127,7 +127,7 @@ npx remake-anything wizard
 Gate pull requests in CI so Remotion animation tweaks never accidentally break cut sync, palette fidelity, or layout SSIM:
 
 ```yaml
-- uses: kim40404/remake-anything@v0.1.2
+- uses: kim40404/remake-anything@v0.1.3
   with:
     reference: fixtures/reference.mp4
     candidate: out/remake.mp4
@@ -469,14 +469,14 @@ This repository ships an agent skill definition at [`skills/remake-anything/SKIL
 
 ### GitHub Actions Regression Gate
 
-Use the official composite action `kim40404/remake-anything@v0.1.2` (or `remake-anything score --min` directly) in CI to ensure edits to shared Remotion components never regress timing, cut F1, or brand palette fidelity:
+Use the official composite action `kim40404/remake-anything@v0.1.3` (or `remake-anything score --min` directly) in CI to ensure edits to shared Remotion components never regress timing, cut F1, or brand palette fidelity:
 
 ```yaml
 - name: Render Remotion Candidate
   run: npm run render
 
 - name: Gate 6-Axis Perceptual Similarity
-  uses: kim40404/remake-anything@v0.1.2
+  uses: kim40404/remake-anything@v0.1.3
   with:
     reference: fixtures/reference.mp4
     candidate: out/remake.mp4

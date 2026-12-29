@@ -45,7 +45,7 @@ if (hasFfmpeg) {
   );
 }
 
-test('v0.1.2 exports, zero-dependency invariant, server.json, action.yml, pyproject.toml, and OpenSSF governance files', () => {
+test('v0.1.3 exports, zero-dependency invariant, server.json, action.yml, pyproject.toml, and OpenSSF governance files', () => {
   assert.equal(typeof api.runWizard, 'function');
   assert.equal(api.wizard, api.runWizard);
   assert.equal(typeof api.startMcpServer, 'function');
@@ -56,19 +56,19 @@ test('v0.1.2 exports, zero-dependency invariant, server.json, action.yml, pyproj
   const lock = JSON.parse(fs.readFileSync(path.join(ROOT, 'package-lock.json'), 'utf8'));
   const serverJson = JSON.parse(fs.readFileSync(path.join(ROOT, 'server.json'), 'utf8'));
 
-  assert.equal(pkg.version, '0.1.2');
-  assert.equal(lock.version, '0.1.2');
-  assert.equal(lock.packages[''].version, '0.1.2');
+  assert.equal(pkg.version, '0.1.3');
+  assert.equal(lock.version, '0.1.3');
+  assert.equal(lock.packages[''].version, '0.1.3');
   assert.equal(pkg.dependencies, undefined, 'must keep 0 runtime npm dependencies');
   assert.equal(pkg.homepage, 'https://kimsang-agent-suite.vercel.app/#remake-anything');
   assert.ok(pkg.files.includes('server.json'));
 
   assert.equal(serverJson.$schema, 'https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json');
   assert.equal(serverJson.name, 'io.github.kim40404/remake-anything');
-  assert.equal(serverJson.version, '0.1.2');
+  assert.equal(serverJson.version, '0.1.3');
   assert.ok(serverJson.description.length > 10 && serverJson.description.length <= 100);
   assert.equal(serverJson.packages[0].identifier, 'remake-anything');
-  assert.equal(serverJson.packages[0].version, '0.1.2');
+  assert.equal(serverJson.packages[0].version, '0.1.3');
   assert.equal(serverJson.packages[0].transport.type, 'stdio');
   assert.deepEqual(serverJson.packages[0].package_arguments, [{ type: 'positional', value: 'mcp' }]);
 
@@ -258,7 +258,7 @@ test('remake-anything mcp serves strictly valid JSON-RPC 2.0 over stdio for init
 
   // Verify 2024-11-05 and 2025-06-18 protocol negotiation
   assert.equal(byId.get(1).result.protocolVersion, '2024-11-05');
-  assert.equal(byId.get(1).result.serverInfo.version, '0.1.2');
+  assert.equal(byId.get(1).result.serverInfo.version, '0.1.3');
   assert.equal(byId.get(2).result.protocolVersion, '2025-06-18');
 
   // Verify ping

@@ -7,7 +7,7 @@ import { score } from './score.js';
 
 export const MCP_SERVER_INFO = {
   name: 'remake-anything',
-  version: '0.1.2',
+  version: '0.1.3',
 } as const;
 
 export const SUPPORTED_MCP_PROTOCOL_VERSIONS = [
