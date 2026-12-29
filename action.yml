@@ -1,6 +1,6 @@
 name: "Remake-Anything — Perceptual Video Similarity CI Gate"
 author: "Kimsang Silalahi"
-description: "Score candidate video renders against a reference video across 6 perceptual axes (SSIM, CIELAB ΔE, Cut F1, Motion, Audio, Duration) in CI."
+description: "Score candidate video renders against a reference across 6 perceptual axes (SSIM, CIELAB ΔE, Cut F1) in CI."
 branding:
   icon: "film"
   color: "red"
