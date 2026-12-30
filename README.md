@@ -527,19 +527,22 @@ The automated test suite ([`test/remake.test.js`](./test/remake.test.js)) synthe
 
 ---
 
-## Try it on Glama
+## Zero-Install Remote HTTP MCP, Cloud API & Glama
 
-The `remake-anything` MCP server is listed on [Glama](https://glama.ai/mcp/servers/kim40404/remake-anything), where you can:
+Score perceptual CIELAB palette distance and shot-boundary F1 convergence remotely with zero local setup:
 
-- browse the server's tools and check its quality score
-- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
+- **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/remake-anything`
+- **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
+- **Interactive 6-Axis Perceptual Workbench:** [kimsang-agent-suite.vercel.app/#remake-anything](https://kimsang-agent-suite.vercel.app/#remake-anything)
+- **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/remake-anything](https://glama.ai/mcp/servers/kim40404/remake-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/remake-anything`
 
 ---
 
-## Author & Commercial Integration
+## Enterprise CI Pack, Done-For-You Sprints & Sponsorship
 
-Built and maintained by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308)).  
-Available for **remote Applied AI / Agent Infrastructure engineering roles** and **custom MCP, agent-security, and QA automation sprints** — reach out at [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com).
+- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🧪 **[48h Web QA & Playwright Sprint ($99)](https://ko-fi.com/c/78023106f9)** · 🔌 **[Custom Website-to-MCP Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)** *(USD PayPal/Card & IDR DANA checkout at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
+- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
+- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 
