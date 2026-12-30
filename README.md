@@ -15,6 +15,8 @@
 ![Output](https://img.shields.io/badge/output-Remotion%20TSX-7c3aed)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
+**[🎬 Interactive 6-Axis Scorer](https://kimsang-agent-suite.vercel.app/#remake-anything)** · **[🔌 1-Click Zero-Install HTTP MCP](https://kimsang-agent-suite.vercel.app/#mcp-quickstart)** · **[☁️ Cloud REST API (RapidAPI)](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)** · **[🚀 Engineering Sprints & Pro Pack](https://kimsang-agent-suite.vercel.app/#pro-checkout)**
+
 Most video tools stop at a prose summary of a clip. `remake-anything` closes the engineering loop: it segments a reference video into frame-accurate shots, extracts perceptual CIELAB palettes and audio beat timings, scaffolds a strict TypeScript **Remotion** project locked to the exact cut timeline, and evaluates every candidate render across six objective signal-processing axes so a human or coding agent can iterate until the remake converges.
 
 ```bash
