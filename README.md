@@ -529,22 +529,18 @@ The automated test suite ([`test/remake.test.js`](./test/remake.test.js)) synthe
 
 ---
 
-## Zero-Install Remote HTTP MCP, Cloud API & Glama
+## Open-Core Editions: Free CLI vs. Turnkey 60fps Launch Films & Content OS
 
-Score perceptual CIELAB palette distance and shot-boundary F1 convergence remotely with zero local setup:
+| Edition | Who It's For | Capabilities Included | Get Started |
+| :--- | :--- | :--- | :--- |
+| **Community CLI (`MIT`, Free)** | Developers writing Remotion TSX | Local shot-boundary & 6-axis perceptual scorer; you hand-craft or prompt your own motion scenes, voiceovers & SFX. | `npx remake-anything <mp4>` |
+| **Done-For-You 60fps Launch Film** | SaaS & AI startups launching a product | **Bespoke 30–60s 60fps `-14 LUFS` product launch film** (16:9 + 9:16) with real UI choreography, expressive voiceover, beat-synced sound design & editable source. | [Book Launch Video ($450 on Contra)](https://contra.com/s/r7bOWqFl-60fps-code-rendered-saa-s-and-ai-product-launch-video) |
+| **Content OS (Private Full System)** | Creators, media teams & agencies | Proprietary **1 Idea → 10 Platforms** AI content factory with built-in 60fps kinetic video engine, 3 carousel engines, AI quality judge & 1-tap Telegram approval. | [Get White-Label Bundle (Rp 500K)](https://kimsang-silalahi.myr.id/catalog/content-os-pabrik-konten-ai-otomatis-1-ide-10-platform-mesin-video-motion-60fps) |
 
 - **Zero-Install Remote Streamable HTTP MCP URL:** `https://kimsang-agent-suite.vercel.app/api/mcp/remake-anything`
 - **Hosted Cloud REST API (Free / Pro SLA):** [RapidAPI Hub — AI Agent Security Firewall & QA Suite](https://rapidapi.com/KimiSilalahi766/api/ai-agent-security-firewall-and-qa-suite)
-- **Interactive 6-Axis Perceptual Workbench:** [kimsang-agent-suite.vercel.app/#remake-anything](https://kimsang-agent-suite.vercel.app/#remake-anything)
 - **Glama Online Inspector:** [glama.ai/mcp/servers/kim40404/remake-anything](https://glama.ai/mcp/servers/kim40404/remake-anything) · **Official Anthropic MCP Registry:** `io.github.kim40404/remake-anything`
-
----
-
-## Enterprise CI Pack, Done-For-You Sprints & Sponsorship
-
-- 📦 **[Enterprise AI Agent Firewall & CI DevSecOps Pack ($19 Instant ZIP)](https://ko-fi.com/s/82815aa626)** · 🧪 **[48h Web QA & Playwright Sprint ($99)](https://ko-fi.com/c/78023106f9)** · 🔌 **[Custom Website-to-MCP Build ($149)](https://ko-fi.com/kimsangsilalahi/commissions?commissionAlias=e1bbfb4625)** *(USD PayPal/Card & IDR DANA checkout at [kimsang-agent-suite.vercel.app/#pro-checkout](https://kimsang-agent-suite.vercel.app/#pro-checkout))*.
-- ❤️ **Support Open-Source Development:** [Sponsor on Ko-fi (0% platform fee, PayPal/Card)](https://ko-fi.com/kimsangsilalahi)
-- 👨‍💻 **Author & Remote Roles:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/kimsang-silalahi-3a8b13308) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
+- 👨‍💻 **Author:** Built by **Kimsang Silalahi** ([GitHub](https://github.com/kim40404) · [Portfolio](https://kimsilalahi.vercel.app) · [Contra](https://contra.com/kimsang_silalahi_akl5uz44) · [YouTube](https://www.youtube.com/@Kimsang_Silalahi) · [kimsilalahi@gmail.com](mailto:kimsilalahi@gmail.com)).
 
 ---
 
